@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T00:25:54.284Z",
+ "aggiornato": "2026-11-30T09:57:25.331Z",
  "fonte": "https://www.csvastialessandria.it",
  "eventi": [
   {
@@ -115,6 +115,15 @@
    "url": "https://www.csvastialessandria.it/2026/12/2/giornata-nazionale-del-parkinson-torna-l-iniziativa-solidale-un-ciclamino-per-il-parkinson",
    "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10895/IMMAGINE%20APA.jpg",
    "zona": "Asti"
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/11/30/la-regione-piemonte-apre-un-bando-per-coinvolgere-gli-ets-nell-osservatorio-sull-abbandono-sociale",
+   "data": "2026-11-30",
+   "titolo": "La Regione Piemonte apre un bando per coinvolgere gli ETS nell'Osservatorio sull'abbandono sociale",
+   "sommario": "I posti disponibili sono 8. Scadenza: lunedì 25 gennaio…",
+   "url": "https://www.csvastialessandria.it/2026/11/30/la-regione-piemonte-apre-un-bando-per-coinvolgere-gli-ets-nell-osservatorio-sull-abbandono-sociale",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10902/immagine.jpg",
+   "zona": ""
   },
   {
    "id": "https://www.csvastialessandria.it/2026/11/29/domenica-29-novembre",
@@ -555,15 +564,6 @@
    "sommario": "Gli eventi in provincia di Asti e Alessandria…",
    "url": "https://www.csvastialessandria.it/2026/11/8/domenica-8-novembre",
    "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10851/IMMAGINE%208.png",
-   "zona": ""
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/7/sabato-7-novembre",
-   "data": "2026-11-07",
-   "titolo": "Sabato 7 novembre",
-   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
-   "url": "https://www.csvastialessandria.it/2026/11/7/sabato-7-novembre",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10850/IMMAGINE%207.png",
    "zona": ""
   },
   {
