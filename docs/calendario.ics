@@ -25,184 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d439dc651d7391336651d365216817c6ec5d65f9@bussola-csvaa
-DTSTAMP:20261130T095725Z
-DTSTART;TZID=Europe/Rome:20261013T173000
-DTEND;TZID=Europe/Rome:20261013T193000
-SUMMARY:CSVAA: incontri "Programmazione CSVAA 2027: confrontiamoci!"
-LOCATION:ASTI – C/o sede CSVAA (via Brofferio\, 110)
-DESCRIPTION:Incontri aperti con le Associazioni per un confronto funzional
- e ad illustrare le Linee Guida che il CSVAA dovrà seguire per mettere a 
- punto la Programmazione dei Servizi che chiude la triennalità\nIl CSVAA 
- è attualmente impegnato \, come ogni anno\, nella "Programmazione" per l
- 'anno a venire: sta cioè mettendo a punto la strategia operativa e le li
- nee d'azione\, in termini di erogazione dei servizi agli ETS\, da adottar
- e nell'anno 2027.\nIl 2027 sarà un anno di particolare rilevanza per il 
- CSVAA e quindi anche per gli ETS: si concluderà il triennio di progettua
- lità 2024-2027\, l'ultimo quindi in cui il Centro Servizi opera secondo 
- direttive individuate nel 2024 e che hanno visto il passaggio dalla mera 
- erogazione di singoli servizi a una collaborazione strategica con gli ETS
- .\nUn passaggio obbligato che mirava a sviluppare le capacità organizzat
- ive e l'autonomia delle associazioni per fare fronte alle rimodulazioni d
- el budget globale a disposizione del CSVAA e che si è tradotto necessari
- amente negli ultimi 2 anni nel ridimensionamento di alcuni servizi erogat
- i dal CSV.\nRicordiamo che tutti i CSV si propongono come punto di riferi
- mento del mondo del volontariato\, operando per offrire un sup\n\nIscrizi
- oni: https://forms.gle/TGi6ug9fDqGP6SFV8\n\nhttps://www.csvastialessandri
- a.it/2026/10/6/csvaa-incontri-programmazione-csvaa-2027-confrontiamoci
-URL:https://www.csvastialessandria.it/2026/10/6/csvaa-incontri-programmazi
- one-csvaa-2027-confrontiamoci
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:CSVAA: incontri "Programmazione CSVAA 2027: confrontiamoci!"
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20847cc51842b692573076ff9b09850a955cc794@bussola-csvaa
-DTSTAMP:20261130T095725Z
-DTSTART;TZID=Europe/Rome:20261016T100000
-DTEND;TZID=Europe/Rome:20261016T120000
-SUMMARY:CSVAA: incontri "Programmazione CSVAA 2027: confrontiamoci!"
-LOCATION:ACQUI TERME – c/o sede Associazione Nazionale Alpini Sezione di
-  Acqui Terme (piazza Don Dolermo)
-DESCRIPTION:Incontri aperti con le Associazioni per un confronto funzional
- e ad illustrare le Linee Guida che il CSVAA dovrà seguire per mettere a 
- punto la Programmazione dei Servizi che chiude la triennalità\nIl CSVAA 
- è attualmente impegnato \, come ogni anno\, nella "Programmazione" per l
- 'anno a venire: sta cioè mettendo a punto la strategia operativa e le li
- nee d'azione\, in termini di erogazione dei servizi agli ETS\, da adottar
- e nell'anno 2027.\nIl 2027 sarà un anno di particolare rilevanza per il 
- CSVAA e quindi anche per gli ETS: si concluderà il triennio di progettua
- lità 2024-2027\, l'ultimo quindi in cui il Centro Servizi opera secondo 
- direttive individuate nel 2024 e che hanno visto il passaggio dalla mera 
- erogazione di singoli servizi a una collaborazione strategica con gli ETS
- .\nUn passaggio obbligato che mirava a sviluppare le capacità organizzat
- ive e l'autonomia delle associazioni per fare fronte alle rimodulazioni d
- el budget globale a disposizione del CSVAA e che si è tradotto necessari
- amente negli ultimi 2 anni nel ridimensionamento di alcuni servizi erogat
- i dal CSV.\nRicordiamo che tutti i CSV si propongono come punto di riferi
- mento del mondo del volontariato\, operando per offrire un sup\n\nIscrizi
- oni: https://forms.gle/TGi6ug9fDqGP6SFV8\n\nhttps://www.csvastialessandri
- a.it/2026/10/6/csvaa-incontri-programmazione-csvaa-2027-confrontiamoci
-URL:https://www.csvastialessandria.it/2026/10/6/csvaa-incontri-programmazi
- one-csvaa-2027-confrontiamoci
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:CSVAA: incontri "Programmazione CSVAA 2027: confrontiamoci!"
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c64c173e304ba3733dac797e19fdebb403ac2aed@bussola-csvaa
-DTSTAMP:20261130T095725Z
-DTSTART;TZID=Europe/Rome:20261020T153000
-DTEND;TZID=Europe/Rome:20261020T173000
-SUMMARY:CSVAA: incontri "Programmazione CSVAA 2027: confrontiamoci!"
-LOCATION:ALESSANDRIA – c/o Sala Iris - Collegio Santa Chiara (Via Voltur
- no 18\, parcheggio interno)
-DESCRIPTION:Incontri aperti con le Associazioni per un confronto funzional
- e ad illustrare le Linee Guida che il CSVAA dovrà seguire per mettere a 
- punto la Programmazione dei Servizi che chiude la triennalità\nIl CSVAA 
- è attualmente impegnato \, come ogni anno\, nella "Programmazione" per l
- 'anno a venire: sta cioè mettendo a punto la strategia operativa e le li
- nee d'azione\, in termini di erogazione dei servizi agli ETS\, da adottar
- e nell'anno 2027.\nIl 2027 sarà un anno di particolare rilevanza per il 
- CSVAA e quindi anche per gli ETS: si concluderà il triennio di progettua
- lità 2024-2027\, l'ultimo quindi in cui il Centro Servizi opera secondo 
- direttive individuate nel 2024 e che hanno visto il passaggio dalla mera 
- erogazione di singoli servizi a una collaborazione strategica con gli ETS
- .\nUn passaggio obbligato che mirava a sviluppare le capacità organizzat
- ive e l'autonomia delle associazioni per fare fronte alle rimodulazioni d
- el budget globale a disposizione del CSVAA e che si è tradotto necessari
- amente negli ultimi 2 anni nel ridimensionamento di alcuni servizi erogat
- i dal CSV.\nRicordiamo che tutti i CSV si propongono come punto di riferi
- mento del mondo del volontariato\, operando per offrire un sup\n\nIscrizi
- oni: https://forms.gle/TGi6ug9fDqGP6SFV8\n\nhttps://www.csvastialessandri
- a.it/2026/10/6/csvaa-incontri-programmazione-csvaa-2027-confrontiamoci
-URL:https://www.csvastialessandria.it/2026/10/6/csvaa-incontri-programmazi
- one-csvaa-2027-confrontiamoci
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:CSVAA: incontri "Programmazione CSVAA 2027: confrontiamoci!"
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:611ecd58bebfbe686a3fe534ba1c7f501c179fd0@bussola-csvaa
-DTSTAMP:20261130T095725Z
-DTSTART;TZID=Europe/Rome:20261023T100000
-DTEND;TZID=Europe/Rome:20261023T120000
-SUMMARY:CSVAA: incontri "Programmazione CSVAA 2027: confrontiamoci!"
-LOCATION:CASALE MONFERRATO – c/o Sportello del CSVAA (via Leardi\, 10 pr
- esso Anffas)
-DESCRIPTION:Incontri aperti con le Associazioni per un confronto funzional
- e ad illustrare le Linee Guida che il CSVAA dovrà seguire per mettere a 
- punto la Programmazione dei Servizi che chiude la triennalità\nIl CSVAA 
- è attualmente impegnato \, come ogni anno\, nella "Programmazione" per l
- 'anno a venire: sta cioè mettendo a punto la strategia operativa e le li
- nee d'azione\, in termini di erogazione dei servizi agli ETS\, da adottar
- e nell'anno 2027.\nIl 2027 sarà un anno di particolare rilevanza per il 
- CSVAA e quindi anche per gli ETS: si concluderà il triennio di progettua
- lità 2024-2027\, l'ultimo quindi in cui il Centro Servizi opera secondo 
- direttive individuate nel 2024 e che hanno visto il passaggio dalla mera 
- erogazione di singoli servizi a una collaborazione strategica con gli ETS
- .\nUn passaggio obbligato che mirava a sviluppare le capacità organizzat
- ive e l'autonomia delle associazioni per fare fronte alle rimodulazioni d
- el budget globale a disposizione del CSVAA e che si è tradotto necessari
- amente negli ultimi 2 anni nel ridimensionamento di alcuni servizi erogat
- i dal CSV.\nRicordiamo che tutti i CSV si propongono come punto di riferi
- mento del mondo del volontariato\, operando per offrire un sup\n\nIscrizi
- oni: https://forms.gle/TGi6ug9fDqGP6SFV8\n\nhttps://www.csvastialessandri
- a.it/2026/10/6/csvaa-incontri-programmazione-csvaa-2027-confrontiamoci
-URL:https://www.csvastialessandria.it/2026/10/6/csvaa-incontri-programmazi
- one-csvaa-2027-confrontiamoci
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:CSVAA: incontri "Programmazione CSVAA 2027: confrontiamoci!"
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f2428054b8a5d459b49f282490d3db1789896799@bussola-csvaa
-DTSTAMP:20261130T095725Z
-DTSTART;TZID=Europe/Rome:20261029T170000
-DTEND;TZID=Europe/Rome:20261029T190000
-SUMMARY:FORMAZIONE CSVAA & Fondazione SociAL: "Dono\, digitale e community
-  fundraising" per gli ETS
-LOCATION:Alessandria – 29 ottobre e 5 novembre
-DESCRIPTION:In presenza ad Alessandria – 29 ottobre e 5 novembre\nNell'a
- mbito delle attività di accompagnamento e rafforzamento rivolte agli Ent
- i del Terzo Settore delle province di Asti e Alessandria\, il CSVAA \, in
-  collaborazione con Fondazione SociAL e Rete del Dono \, promuove un perc
- orso formativo dedicato al fundraising digitale e al community fundraisin
- g.\nIl percorso prevede due incontri in presenza \, della durata di due o
- re ciascuno \, con un approccio divulgativo ma fortemente orientato alla 
- pratica\, che si terranno il 29 ottobre e il 5 novembre dalle 17 alle 19 
- in presenza presso la sede di Cultura e Sviluppo in Piazza Fabrizio De An
- dre 76\, ad Alessandria.\nL'iniziativa nasce con l'obiettivo di offrire a
- gli enti una lettura aggiornata dei cambiamenti che stanno trasformando i
- l mondo del dono e della raccolta fondi \, fornendo al tempo stesso strum
- enti pratici per sviluppare strategie più partecipative\, sostenibili e 
- strettamente connesse al territorio. Per molte organizzazioni\, in partic
- olare quelle che si avvicinano per la prima volta al fundraising struttur
- ato\, il digitale e il crowdfunding rappresentano infatti un'opportunità
-  concreta per aumentare la propria visibilità \, coinvolgere nu\n\nIscri
- zioni: https://forms.gle/4zGC6SP2YqrxfZ4E7\n\nhttps://www.csvastialessand
- ria.it/2026/10/15/formazione-csvaa--fondazione-social-dono--digitale-e-co
- mmunity-fundraising-per-gli-ets
-URL:https://www.csvastialessandria.it/2026/10/15/formazione-csvaa--fondazi
- one-social-dono--digitale-e-community-fundraising-per-gli-ets
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:FORMAZIONE CSVAA & Fondazione SociAL: "Dono\, digitale e commu
- nity fundraising" per gli ETS
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:10605c333292dcbd415279baa02c122789d7065a@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;TZID=Europe/Rome:20261105T170000
 DTEND;TZID=Europe/Rome:20261105T190000
 SUMMARY:FORMAZIONE CSVAA & Fondazione SociAL: "Dono\, digitale e community
@@ -239,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b6715fced0df8b620db8ae49d97d173d0d0f5e0b@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;TZID=Europe/Rome:20261120T180000
 DTEND;TZID=Europe/Rome:20261120T200000
 SUMMARY:CSVAA: Incontro ad Alessandria di Orientamento al Volontariato
@@ -270,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c8c3e7617e1a308d42d93c130f81b6c9988e391b@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CSVAA: Corso Base "Sicurezza sul lavoro per il no profit"
@@ -304,7 +128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c091096b7a5331c0483abbe0e3eb2ecffe29b9a4@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Scadenza bando: Bando Oratori\, Terzo Settore\, ex ONLUS 2026 per 
@@ -322,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc05ecc10df6ebddcdb4d499d607a0b6c0f8c165@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;VALUE=DATE:20260707
 DTEND;VALUE=DATE:20260708
 SUMMARY:Scadenza bando: Bando 8 Regione Piemonte
@@ -339,7 +163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:86230516dace37fd2bc9e00348ab6d14e015777b@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:Scadenza bando: Immagini e Prospettive
@@ -355,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e66d72fba60a820eecca3000765948f81ba22bc2@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:Scadenza bando: Bando per l’internazionalizzazione dell’offert
@@ -373,7 +197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:417a0efb10c97aa5797779da0933adb1593585e1@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:Scadenza bando: La musica che fa bene ai bambini
@@ -389,7 +213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:75660b207aa920ec764573336cea1d9fc32c1e62@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
 SUMMARY:Scadenza bando: Fondazione CRT: Bando Missione Soccorso
@@ -405,7 +229,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11d5532651df7234ecfdee9085d58a0da55300dd@bussola-csvaa
-DTSTAMP:20261130T095725Z
+DTSTAMP:20261130T232756Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:Scadenza bando: Leroy Merlin: "Bricolage del Cuore"
