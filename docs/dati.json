@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T16:14:46.948Z",
+ "aggiornato": "2026-12-02T13:58:12.985Z",
  "fonte": "https://www.csvastialessandria.it",
  "eventi": [
   {
@@ -47,6 +47,15 @@
   }
  ],
  "notizie": [
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/2/bilancio-sociale-il-2025-del-csvaa-sul-territorio-e-in-piemonte",
+   "data": "2026-12-02",
+   "titolo": "Bilancio Sociale: il 2025 del CSVAA sul territorio e in Piemonte",
+   "sommario": "Tutti i numeri dell’impegno dei CSV nei Bilanci Sociali di CSVAA e CSVNet Piemonte…",
+   "url": "https://www.csvastialessandria.it/2026/12/2/bilancio-sociale-il-2025-del-csvaa-sul-territorio-e-in-piemonte",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10903/immagine%20bilancio%20per%20sito.jpg",
+   "zona": ""
+  },
   {
    "id": "https://www.csvastialessandria.it/2026/12/2/giornata-nazionale-del-parkinson-torna-l-iniziativa-solidale-un-ciclamino-per-il-parkinson",
    "data": "2026-12-02",
@@ -495,15 +504,6 @@
    "sommario": "20 novembre ore 18 – Beviamo un caffè insieme e parliamo di volontariato!…",
    "url": "https://www.csvastialessandria.it/2026/11/9/csvaa-incontro-ad-alessandria-di-orientamento-al-volontariato",
    "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10853/IMMAGINE%20NUOVI%20VOLONTARI%20X%20SITO.png",
-   "zona": ""
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/8/domenica-8-novembre",
-   "data": "2026-11-08",
-   "titolo": "Domenica 8 novembre",
-   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
-   "url": "https://www.csvastialessandria.it/2026/11/8/domenica-8-novembre",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10851/IMMAGINE%208.png",
    "zona": ""
   },
   {
