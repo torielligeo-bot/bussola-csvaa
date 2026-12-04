@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03T16:40:52.312Z",
+ "aggiornato": "2026-12-04T09:12:20.422Z",
  "fonte": "https://www.csvastialessandria.it",
  "eventi": [
   {
@@ -134,7 +134,7 @@
    "titolo": "CSVAA e RADIO GOLD festeggiano insieme la Giornata internazionale del Volontariato",
    "sommario": "Il 5 dicembre una trasmissione speciale dedicata a chi, ogni giorno, fa la differenza…",
    "url": "https://www.csvastialessandria.it/2026/12/3/csvaa-e-radio-gold-festeggiano-insieme-la-giornata-internazionale-del-volontariato",
-   "immagine": "https://www.csvastialessandria.it/images/news_primo.jpg",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10921/eeeeee.jpg",
    "zona": ""
   },
   {
@@ -525,6 +525,15 @@
    "zona": "Alessandria"
   },
   {
+   "id": "https://www.csvastialessandria.it/2026/11/14/sabato-14-novembre",
+   "data": "2026-11-14",
+   "titolo": "Sabato 14 novembre",
+   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
+   "url": "https://www.csvastialessandria.it/2026/11/14/sabato-14-novembre",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10866/IMMAGINE%2014.png",
+   "zona": ""
+  },
+  {
    "id": "https://www.csvastialessandria.it/2026/11/14/convegno-scientifico-dedicato-alla-sindrome-di-lynch-e-alla-genetica-oncologica",
    "data": "2026-11-14",
    "titolo": "Convegno Scientifico dedicato alla Sindrome di Lynch e alla Genetica Oncologica",
@@ -576,15 +585,6 @@
    "sommario": "Felizzano – Serata di presentazione…",
    "url": "https://www.csvastialessandria.it/2026/11/5/corso-per-soccorritori-118",
    "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10828/IMMAGINE%20FELIZZANO.png",
-   "zona": "Alessandria"
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/5/al-via-la-campagna-clementine-biologiche-e-non-solo",
-   "data": "2026-11-05",
-   "titolo": "Al via la Campagna \"Clementine biologiche e non solo...\"",
-   "sommario": "Alessandria – A cura di Verso il Kurdistan ODV…",
-   "url": "https://www.csvastialessandria.it/2026/11/5/al-via-la-campagna-clementine-biologiche-e-non-solo",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10847/IMMAGINE%20KURDISTAN.png",
    "zona": "Alessandria"
   }
  ],
