@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:45:58.994Z",
+ "aggiornato": "2026-12-11T03:36:08.883Z",
  "fonte": "https://www.csvastialessandria.it",
  "eventi": [
   {
@@ -47,6 +47,132 @@
   }
  ],
  "notizie": [
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/15/altri-eventi-sul-territorio",
+   "data": "2026-12-15",
+   "titolo": "Altri eventi sul territorio",
+   "sommario": "In provincia di Asti e Alessandria…",
+   "url": "https://www.csvastialessandria.it/2026/12/15/altri-eventi-sul-territorio",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10935/IMMAGINE%20ALTRI%20EVENTI.png",
+   "zona": ""
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/13/domenica-13-dicembre",
+   "data": "2026-12-13",
+   "titolo": "Domenica 13 dicembre",
+   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
+   "url": "https://www.csvastialessandria.it/2026/12/13/domenica-13-dicembre",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10934/IMMAGINE%2013.png",
+   "zona": ""
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/12/sabato-12-dicembre",
+   "data": "2026-12-12",
+   "titolo": "Sabato 12 dicembre",
+   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
+   "url": "https://www.csvastialessandria.it/2026/12/12/sabato-12-dicembre",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10933/IMMAGINE%2012.png",
+   "zona": ""
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/12/un-week-end-di-grande-musica-nella-chiesa-di-san-martino-per-il-restauro-dell-organo-ottocentesco",
+   "data": "2026-12-12",
+   "titolo": "Un week end di grande musica nella Chiesa di San Martino per il restauro dell'organo ottocentesco",
+   "sommario": "Asti - Dal 12 al 15 dicembre il Gruppo Culturale San Martino ODV propone un ricco cartellone tra valzer mandolinistici, capolavori corali di Mozart e le esibizioni delle giovani orchestre scolastiche del territorio…",
+   "url": "https://www.csvastialessandria.it/2026/12/12/un-week-end-di-grande-musica-nella-chiesa-di-san-martino-per-il-restauro-dell-organo-ottocentesco",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10930/GRUPPO%20CULTURALE%20SM.jpg",
+   "zona": "Asti"
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/11/venerdi-11-dicembre",
+   "data": "2026-12-11",
+   "titolo": "Venerdì 11 dicembre",
+   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
+   "url": "https://www.csvastialessandria.it/2026/12/11/venerdi-11-dicembre",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10932/IMMAGINE%2011.png",
+   "zona": ""
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/11/non-solo-accoglienza-ma-anche-servizi-per-ricostruire-una-vita-due-nuovi-spazi-inaugurati-dal-cissaca",
+   "data": "2026-12-11",
+   "titolo": "Non solo accoglienza ma anche servizi per ricostruire una vita: due nuovi spazi inaugurati dal Cissaca",
+   "sommario": "Alessandria – Presentazione e visita guidata…",
+   "url": "https://www.csvastialessandria.it/2026/12/11/non-solo-accoglienza-ma-anche-servizi-per-ricostruire-una-vita-due-nuovi-spazi-inaugurati-dal-cissaca",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10931/IMMAGINE%20CISSACA.jpg",
+   "zona": "Alessandria"
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/11/il-dovere-della-memoria-due-giorni-ad-asti-nel-segno-di-paolo-de-benedetti",
+   "data": "2026-12-11",
+   "titolo": "Il dovere della memoria: due giorni ad Asti nel segno di Paolo De Benedetti",
+   "sommario": "Asti - Venerdì 11 e sabato 12 dicembre il Cepros Asti OdV ricorda il teologo e biblista nel decennale della scomparsa con un recital al Foyer delle Famiglie e un convegno nazionale alla Biblioteca…",
+   "url": "https://www.csvastialessandria.it/2026/12/11/il-dovere-della-memoria-due-giorni-ad-asti-nel-segno-di-paolo-de-benedetti",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10926/IMMAGINE-CEPROS.jpg",
+   "zona": "Asti"
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/11/vivere-qui-e-ora-odv-mostra-d-autore",
+   "data": "2026-12-11",
+   "titolo": "Vivere qui e ora odv: mostra d'autore",
+   "sommario": "Asti - Il 12 e 13 dicembre, all’Hub culturale Memoria Futura, arte e cure palliative si incontrano in una due giorni dedicata alle emozioni, alla creatività e alla cultura del prendersi cura…",
+   "url": "https://www.csvastialessandria.it/2026/12/11/vivere-qui-e-ora-odv-mostra-d-autore",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10928/IMMAGINE%20VIVERE%20QUI%20E%20ORA.png",
+   "zona": "Asti"
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/10/il-volontariato-protagonista-in-radio-anche-questa-settimana-(e-sono-disponibili-le-puntate-precedenti)",
+   "data": "2026-12-10",
+   "titolo": "Il volontariato protagonista in radio anche questa settimana (e sono disponibili le puntate precedenti!)",
+   "sommario": "Ospiti Undicipuntodue, Telefono Amico e Stare Bene Insieme…",
+   "url": "https://www.csvastialessandria.it/2026/12/10/il-volontariato-protagonista-in-radio-anche-questa-settimana-(e-sono-disponibili-le-puntate-precedenti)",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10922/IMMAGINE%20RADIO.jpg",
+   "zona": ""
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/10/csvaa-variazioni-orari-uffici-lunedi-14-dicembre",
+   "data": "2026-12-10",
+   "titolo": "CSVAA: Variazioni orari uffici lunedì 14 dicembre",
+   "sommario": "Uffici di Asti chiusi, uffici di Alessandria aperti fino alle 11…",
+   "url": "https://www.csvastialessandria.it/2026/12/10/csvaa-variazioni-orari-uffici-lunedi-14-dicembre",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10923/IMMAGINE%20CHIUSURA.png",
+   "zona": ""
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/10/chiusura-servizi-di-stampa-interna-per-festivita-natalizie",
+   "data": "2026-12-10",
+   "titolo": "Chiusura Servizi di Stampa interna per festività natalizie",
+   "sommario": "Termine ultimo: 17 dicembre…",
+   "url": "https://www.csvastialessandria.it/2026/12/10/chiusura-servizi-di-stampa-interna-per-festivita-natalizie",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10924/IMMAGINE%20SERVIZI.png",
+   "zona": ""
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/10/la-cura-come-rivoluzione-politica-con-riccardo-sollini",
+   "data": "2026-12-10",
+   "titolo": "\"La cura come rivoluzione politica\" con Riccardo Sollini",
+   "sommario": "Fondazione Social – Dalle 17 presenti le Associazioni con Banchetti Natalizi…",
+   "url": "https://www.csvastialessandria.it/2026/12/10/la-cura-come-rivoluzione-politica-con-riccardo-sollini",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10925/IMMAGINE%20SOCIAL.png",
+   "zona": ""
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/10/incontro-pubblico-con-angelo-d-orsi",
+   "data": "2026-12-10",
+   "titolo": "Incontro pubblico con Angelo D'Orsi",
+   "sommario": "Alessandria – Evento promosso da Circolo Agorà…",
+   "url": "https://www.csvastialessandria.it/2026/12/10/incontro-pubblico-con-angelo-d-orsi",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10927/IMMAGINE%20AGORA.png",
+   "zona": "Alessandria"
+  },
+  {
+   "id": "https://www.csvastialessandria.it/2026/12/10/santa-lucia-quattro-giorni-di-celebrazioni-ed-eventi",
+   "data": "2026-12-10",
+   "titolo": "Santa Lucia: quattro giorni di celebrazioni ed eventi",
+   "sommario": "Alessandria – Dal 10 al 13 dicembre il gruppo scout Agesci apre le porte della chiesa alla cittadinanza…",
+   "url": "https://www.csvastialessandria.it/2026/12/10/santa-lucia-quattro-giorni-di-celebrazioni-ed-eventi",
+   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10929/IMMAGINE%20SCOUT.png",
+   "zona": "Alessandria"
+  },
   {
    "id": "https://www.csvastialessandria.it/2026/12/6/domenca-6-dicembre",
    "data": "2026-12-06",
@@ -390,15 +516,6 @@
    "zona": ""
   },
   {
-   "id": "https://www.csvastialessandria.it/2026/11/21/sabato-21-novembre",
-   "data": "2026-11-21",
-   "titolo": "Sabato 21 novembre",
-   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
-   "url": "https://www.csvastialessandria.it/2026/11/21/sabato-21-novembre",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10878/IMMAGINE%2021.png",
-   "zona": ""
-  },
-  {
    "id": "https://www.csvastialessandria.it/2026/11/21/cena-dell-abbraccio-2026",
    "data": "2026-11-21",
    "titolo": "Cena dell'Abbraccio 2026",
@@ -435,15 +552,6 @@
    "zona": "Alessandria"
   },
   {
-   "id": "https://www.csvastialessandria.it/2026/11/20/altri-eventi-sul-territorio",
-   "data": "2026-11-20",
-   "titolo": "Altri eventi sul territorio",
-   "sommario": "In provincia di Asti e Alessandria…",
-   "url": "https://www.csvastialessandria.it/2026/11/20/altri-eventi-sul-territorio",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10881/IMMAGINE%20ALTRI%20EVENTI.png",
-   "zona": ""
-  },
-  {
    "id": "https://www.csvastialessandria.it/2026/11/20/libera-presenta-il-dossier-linea-libera-asti-2025-un-indagine-sulla-percezione-della-legalita-e-della-sicurezza",
    "data": "2026-11-20",
    "titolo": "Libera presenta il dossier \"Linea Libera Asti 2025\": un'indagine sulla percezione della legalità e della sicurezza",
@@ -451,42 +559,6 @@
    "url": "https://www.csvastialessandria.it/2026/11/20/libera-presenta-il-dossier-linea-libera-asti-2025-un-indagine-sulla-percezione-della-legalita-e-della-sicurezza",
    "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10872/Immagine%20Libera.jpg",
    "zona": "Asti"
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/19/il-volontariato-protagonista-in-radio-anche-questa-settimana-(e-sono-disponibili-le-puntate-precedenti)",
-   "data": "2026-11-19",
-   "titolo": "Il volontariato protagonista in radio anche questa settimana (e sono disponibili le puntate precedenti!)",
-   "sommario": "Ospiti L’Abbraccio, ASSEFA, Associazione Parkinson Gli Amici di Lucia e L’Ulivo e il libro…",
-   "url": "https://www.csvastialessandria.it/2026/11/19/il-volontariato-protagonista-in-radio-anche-questa-settimana-(e-sono-disponibili-le-puntate-precedenti)",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10745/IMMAGINE%20RADIO.jpg",
-   "zona": ""
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/19/incontro-passi-sicuri-formazione-per-una-prevenzione-efficace-dalle-truffe",
-   "data": "2026-11-19",
-   "titolo": "Incontro \"Passi sicuri: formazione per una prevenzione efficace dalle truffe\"",
-   "sommario": "Venerdì 27 novembre, ad Alessandria in presenza, a cura di Human Art…",
-   "url": "https://www.csvastialessandria.it/2026/11/19/incontro-passi-sicuri-formazione-per-una-prevenzione-efficace-dalle-truffe",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10869/IMMAGINE%20PASSI%20SICURI.png",
-   "zona": ""
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/19/corso-base-sicurezza-sul-lavoro-per-il-no-profit",
-   "data": "2026-11-19",
-   "titolo": "Corso base \"Sicurezza sul lavoro per il no profit\"",
-   "sommario": "Sabato 28 novembre, in presenza (4 ore) ad Alessandria…",
-   "url": "https://www.csvastialessandria.it/2026/11/19/corso-base-sicurezza-sul-lavoro-per-il-no-profit",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10870/IMMAGINE%20SICUREZZA.png",
-   "zona": ""
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/19/beni-confiscati--anci-e-csvnet-insieme-per-restituirli-alle-comunita-attraverso-progetti-sociali",
-   "data": "2026-11-19",
-   "titolo": "Beni confiscati, ANCI e CSVnet insieme per restituirli alle comunità attraverso progetti sociali",
-   "sommario": "Implementato a livello operativo l’accordo siglato nel 2024 per favorire la collaborazione tra Comuni, Centri di servizio per il volontariato ed ETS. Il protocollo sottoscritto da Gaetano Manfredi e Chiara Tommasini…",
-   "url": "https://www.csvastialessandria.it/2026/11/19/beni-confiscati--anci-e-csvnet-insieme-per-restituirli-alle-comunita-attraverso-progetti-sociali",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10871/IMMAGINE%20BENI.jpeg",
-   "zona": ""
   },
   {
    "id": "https://www.csvastialessandria.it/2026/11/19/con-il-progetto-l-acaps-incontra-la-scuola-l-edizione-2026-porta-i-segreti-della-polizia-scientifica-anche-a-torino",
@@ -507,84 +579,12 @@
    "zona": "Alessandria"
   },
   {
-   "id": "https://www.csvastialessandria.it/2026/11/15/domenica-15-novembre",
-   "data": "2026-11-15",
-   "titolo": "Domenica 15 novembre",
-   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
-   "url": "https://www.csvastialessandria.it/2026/11/15/domenica-15-novembre",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10867/IMMAGINE%2015.png",
-   "zona": ""
-  },
-  {
    "id": "https://www.csvastialessandria.it/2026/11/15/spettacolo-teatrale-nove-giorni-a-cura-della-compagnia-teatrovillaggioindipendente",
    "data": "2026-11-15",
    "titolo": "Spettacolo teatrale \"Nove Giorni\" a cura della Compagnia Teatrovillaggioindipendente",
    "sommario": "San Baudolino – Con l’Associazione Teatro Insieme…",
    "url": "https://www.csvastialessandria.it/2026/11/15/spettacolo-teatrale-nove-giorni-a-cura-della-compagnia-teatrovillaggioindipendente",
    "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10863/IMMAGINE%20TEATRO.png",
-   "zona": "Alessandria"
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/14/sabato-14-novembre",
-   "data": "2026-11-14",
-   "titolo": "Sabato 14 novembre",
-   "sommario": "Gli eventi in provincia di Asti e Alessandria…",
-   "url": "https://www.csvastialessandria.it/2026/11/14/sabato-14-novembre",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10866/IMMAGINE%2014.png",
-   "zona": ""
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/14/convegno-scientifico-dedicato-alla-sindrome-di-lynch-e-alla-genetica-oncologica",
-   "data": "2026-11-14",
-   "titolo": "Convegno Scientifico dedicato alla Sindrome di Lynch e alla Genetica Oncologica",
-   "sommario": "Asti - Dalla genetica alla clinica: l'approccio multidisciplinare nella gestione dei tumori intestinali e ginecologici…",
-   "url": "https://www.csvastialessandria.it/2026/11/14/convegno-scientifico-dedicato-alla-sindrome-di-lynch-e-alla-genetica-oncologica",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10860/Immagine-Lilt-Asti.jpg",
-   "zona": "Asti"
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/14/premio-davide-lajolo-il-ramarro-2026-a-gad-lerner",
-   "data": "2026-11-14",
-   "titolo": "Premio Davide Lajolo \"Il ramarro\" 2026 a Gad Lerner",
-   "sommario": "Asti - Il riconoscimento al giornalista per il suo contributo all’innovazione dell’informazione e il suo impegno da voce critica e indipendente. La cerimonia il 14 novembre alla Biblioteca Astense…",
-   "url": "https://www.csvastialessandria.it/2026/11/14/premio-davide-lajolo-il-ramarro-2026-a-gad-lerner",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10861/Immagine%20Associazione%20Davide%20Lajolo.png",
-   "zona": "Asti"
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/14/insieme-ad-asti-una-giornata-aperta-alla-cittadinanza-per-la-prevenzione-e-il-contrasto-alla-violenza-di-genere",
-   "data": "2026-11-14",
-   "titolo": "INSIEME. Ad Asti una giornata aperta alla cittadinanza per la prevenzione e il contrasto alla violenza di genere",
-   "sommario": "Asti - Con la Fondazione Goria un pomeriggio di dialogo e laboratori aperti a tutti…",
-   "url": "https://www.csvastialessandria.it/2026/11/14/insieme-ad-asti-una-giornata-aperta-alla-cittadinanza-per-la-prevenzione-e-il-contrasto-alla-violenza-di-genere",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10862/Immagine%20Fondazione%20Goria.png",
-   "zona": "Asti"
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/7/ad-alessandria-e-provincia-tornano-i-cioccolatini-della-ricerca-airc",
-   "data": "2026-11-07",
-   "titolo": "Ad Alessandria e provincia tornano i Cioccolatini della Ricerca AIRC",
-   "sommario": "Un piccolo gesto per grandi progressi…",
-   "url": "https://www.csvastialessandria.it/2026/11/7/ad-alessandria-e-provincia-tornano-i-cioccolatini-della-ricerca-airc",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10845/IMMAGINE%20AIRC.jpg",
-   "zona": "Alessandria"
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/6/portami-via-festival-2026-dalla-forza-e-l-inerme-alla-forza-dell-inerme",
-   "data": "2026-11-06",
-   "titolo": "Portami via Festival 2026: dalla «forza e l'inerme» alla «forza dell'inerme»",
-   "sommario": "Tre giorni di musica, cinema, letteratura e testimonianze, per raccontare la forza della fragilità, il valore della memoria e la resistenza come forma di libertà…",
-   "url": "https://www.csvastialessandria.it/2026/11/6/portami-via-festival-2026-dalla-forza-e-l-inerme-alla-forza-dell-inerme",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10848/IMMAGINE%20PORTAMI%20VIA.jpg",
-   "zona": "Asti"
-  },
-  {
-   "id": "https://www.csvastialessandria.it/2026/11/5/corso-per-soccorritori-118",
-   "data": "2026-11-05",
-   "titolo": "Corso per Soccorritori 118",
-   "sommario": "Felizzano – Serata di presentazione…",
-   "url": "https://www.csvastialessandria.it/2026/11/5/corso-per-soccorritori-118",
-   "immagine": "https://www.csvastialessandria.it/cgi-bin/news/10828/IMMAGINE%20FELIZZANO.png",
    "zona": "Alessandria"
   }
  ],
