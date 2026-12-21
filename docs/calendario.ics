@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:10605c333292dcbd415279baa02c122789d7065a@bussola-csvaa
-DTSTAMP:20261221T021801Z
+DTSTAMP:20261221T090519Z
 DTSTART;TZID=Europe/Rome:20261105T170000
 DTEND;TZID=Europe/Rome:20261105T190000
 SUMMARY:FORMAZIONE CSVAA & Fondazione SociAL: "Dono\, digitale e community
@@ -63,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b6715fced0df8b620db8ae49d97d173d0d0f5e0b@bussola-csvaa
-DTSTAMP:20261221T021801Z
+DTSTAMP:20261221T090519Z
 DTSTART;TZID=Europe/Rome:20261120T180000
 DTEND;TZID=Europe/Rome:20261120T200000
 SUMMARY:CSVAA: Incontro ad Alessandria di Orientamento al Volontariato
@@ -94,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c8c3e7617e1a308d42d93c130f81b6c9988e391b@bussola-csvaa
-DTSTAMP:20261221T021801Z
+DTSTAMP:20261221T090519Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CSVAA: Corso Base "Sicurezza sul lavoro per il no profit"
@@ -124,124 +124,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:CSVAA: Corso Base "Sicurezza sul lavoro per il no profit"
 TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c091096b7a5331c0483abbe0e3eb2ecffe29b9a4@bussola-csvaa
-DTSTAMP:20261221T021801Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:Scadenza bando: Bando Oratori\, Terzo Settore\, ex ONLUS 2026 per 
- arredi\, spazi esterni e sport
-DESCRIPTION:Domande fino al 9 ottobre\nIl bando promosso dal Dipartimento 
- per lo Sport mette a disposizione contributi fino a 50.000 € per la...\
- n\nhttps://www.csvastialessandria.it/bandi/articolo.asp?id=249
-URL:https://www.csvastialessandria.it/bandi/articolo.asp?id=249
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Scade tra 7 giorni: Bando Oratori\, Terzo Settore\, ex ONLUS 2
- 026 per arredi\, spazi esterni e sport
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fc05ecc10df6ebddcdb4d499d607a0b6c0f8c165@bussola-csvaa
-DTSTAMP:20261221T021801Z
-DTSTART;VALUE=DATE:20260707
-DTEND;VALUE=DATE:20260708
-SUMMARY:Scadenza bando: Bando 8 Regione Piemonte
-DESCRIPTION:È stato pubblicato il Bando 8 della Regione Piemonte\, che mi
- ra a finanziare interventi di rilevanza locale\, promuovendo iniziative s
- ociali\,...\n\nhttps://www.csvastialessandria.it/bandi/articolo.asp?id=24
- 7
-URL:https://www.csvastialessandria.it/bandi/articolo.asp?id=247
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Scade tra 7 giorni: Bando 8 Regione Piemonte
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:86230516dace37fd2bc9e00348ab6d14e015777b@bussola-csvaa
-DTSTAMP:20261221T021801Z
-DTSTART;VALUE=DATE:20260416
-DTEND;VALUE=DATE:20260417
-SUMMARY:Scadenza bando: Immagini e Prospettive
-DESCRIPTION:Immagini e prospettive è il progetto della Fondazione CRT ded
- icato alle attività espositive\, al design ed ai festival...\n\nhttps://
- www.csvastialessandria.it/bandi/articolo.asp?id=244
-URL:https://www.csvastialessandria.it/bandi/articolo.asp?id=244
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Scade tra 7 giorni: Immagini e Prospettive
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e66d72fba60a820eecca3000765948f81ba22bc2@bussola-csvaa
-DTSTAMP:20261221T021801Z
-DTSTART;VALUE=DATE:20260421
-DTEND;VALUE=DATE:20260422
-SUMMARY:Scadenza bando: Bando per l’internazionalizzazione dell’offert
- a culturale
-DESCRIPTION:La Fondazione Compagnia di San Paolo guarda alla cultura come 
- elemento chiave per il benessere delle persone\, la...\n\nhttps://www.csv
- astialessandria.it/bandi/articolo.asp?id=245
-URL:https://www.csvastialessandria.it/bandi/articolo.asp?id=245
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Scade tra 7 giorni: Bando per l’internazionalizzazione dell
- ’offerta culturale
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:417a0efb10c97aa5797779da0933adb1593585e1@bussola-csvaa
-DTSTAMP:20261221T021801Z
-DTSTART;VALUE=DATE:20260531
-DTEND;VALUE=DATE:20260601
-SUMMARY:Scadenza bando: La musica che fa bene ai bambini
-DESCRIPTION:La Musica come fattore comune delle Nostre Aree di Impegno.Sia
- mo convinti che la Musica\, come strumento di cura\, educazione e integra
- zione\,...\n\nhttps://www.csvastialessandria.it/bandi/articolo.asp?id=246
-URL:https://www.csvastialessandria.it/bandi/articolo.asp?id=246
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Scade tra 7 giorni: La musica che fa bene ai bambini
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:75660b207aa920ec764573336cea1d9fc32c1e62@bussola-csvaa
-DTSTAMP:20261221T021801Z
-DTSTART;VALUE=DATE:20260317
-DTEND;VALUE=DATE:20260318
-SUMMARY:Scadenza bando: Fondazione CRT: Bando Missione Soccorso
-DESCRIPTION:Missione Soccorso è il bando della Fondazione CRT che contrib
- uisce all’efficienza dei servizi di primo soccorso espletati dalle...\n
- \nhttps://www.csvastialessandria.it/bandi/articolo.asp?id=237
-URL:https://www.csvastialessandria.it/bandi/articolo.asp?id=237
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Scade tra 7 giorni: Fondazione CRT: Bando Missione Soccorso
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:11d5532651df7234ecfdee9085d58a0da55300dd@bussola-csvaa
-DTSTAMP:20261221T021801Z
-DTSTART;VALUE=DATE:20260315
-DTEND;VALUE=DATE:20260316
-SUMMARY:Scadenza bando: Leroy Merlin: "Bricolage del Cuore"
-DESCRIPTION:Migliorare la casa significa migliorare la vita.Per questo mot
- ivo\, siamo orgogliosi di annunciare l'apertura della Call 2026 per il "B
- ricolage del...\n\nhttps://www.csvastialessandria.it/bandi/articolo.asp?i
- d=240
-URL:https://www.csvastialessandria.it/bandi/articolo.asp?id=240
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Scade tra 7 giorni: Leroy Merlin: "Bricolage del Cuore"
-TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 END:VCALENDAR

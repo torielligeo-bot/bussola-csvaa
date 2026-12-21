@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T02:18:01.891Z",
+ "aggiornato": "2026-12-21T09:05:19.021Z",
  "fonte": "https://www.csvastialessandria.it",
  "eventi": [
   {
@@ -588,86 +588,5 @@
    "zona": "Alessandria"
   }
  ],
- "bandi": [
-  {
-   "id": "bando-249",
-   "pubblicato": "2026-10-01",
-   "scadenza": "2026-10-09",
-   "titolo": "Bando Oratori, Terzo Settore, ex ONLUS 2026 per arredi, spazi esterni e sport",
-   "sommario": "Domande fino al 9 ottobre\nIl bando promosso dal Dipartimento per lo Sport mette a disposizione contributi fino a 50.000 € per la...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=249"
-  },
-  {
-   "id": "bando-248",
-   "pubblicato": "2026-05-28",
-   "scadenza": "",
-   "titolo": "Bando \"Break the Loop\": finanziamenti e percorsi di accompagnamento per progetti di giovani under 30 delle province di Asti e Biella",
-   "sommario": "inestra di candidatura: dal 1° giugno al 31 luglio 2026\nI giovani non sono semplici spettatori, ma i veri protagonisti del cambiamento....",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=248"
-  },
-  {
-   "id": "bando-247",
-   "pubblicato": "2026-05-21",
-   "scadenza": "2026-07-07",
-   "titolo": "Bando 8 Regione Piemonte",
-   "sommario": "È stato pubblicato il Bando 8 della Regione Piemonte, che mira a finanziare interventi di rilevanza locale, promuovendo iniziative sociali,...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=247"
-  },
-  {
-   "id": "bando-244",
-   "pubblicato": "2026-03-31",
-   "scadenza": "2026-04-16",
-   "titolo": "Immagini e Prospettive",
-   "sommario": "Immagini e prospettive è il progetto della Fondazione CRT dedicato alle attività espositive, al design ed ai festival...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=244"
-  },
-  {
-   "id": "bando-245",
-   "pubblicato": "2026-03-31",
-   "scadenza": "2026-04-21",
-   "titolo": "Bando per l’internazionalizzazione dell’offerta culturale",
-   "sommario": "La Fondazione Compagnia di San Paolo guarda alla cultura come elemento chiave per il benessere delle persone, la...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=245"
-  },
-  {
-   "id": "bando-246",
-   "pubblicato": "2026-03-31",
-   "scadenza": "2026-05-31",
-   "titolo": "La musica che fa bene ai bambini",
-   "sommario": "La Musica come fattore comune delle Nostre Aree di Impegno.Siamo convinti che la Musica, come strumento di cura, educazione e integrazione,...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=246"
-  },
-  {
-   "id": "bando-237",
-   "pubblicato": "2026-02-26",
-   "scadenza": "2026-03-17",
-   "titolo": "Fondazione CRT: Bando Missione Soccorso",
-   "sommario": "Missione Soccorso è il bando della Fondazione CRT che contribuisce all’efficienza dei servizi di primo soccorso espletati dalle...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=237"
-  },
-  {
-   "id": "bando-238",
-   "pubblicato": "2026-02-26",
-   "scadenza": "",
-   "titolo": "Fondazione CRT: Bando richieste ordinarie",
-   "sommario": "Aperto il Bando Ordinarie 2026 della Fondazione CRT, lo strumento attraverso cui la Fondazione sostiene iniziative coerenti con i...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=238"
-  },
-  {
-   "id": "bando-239",
-   "pubblicato": "2026-02-26",
-   "scadenza": "",
-   "titolo": "Consiglio Regionale Piemonte: Patrocini onerosi",
-   "sommario": "Patrocini onerosi 2026\nDUP N. 324/2025 - Criteri e modalità per l'organizzazione e la partecipazione a iniziative e manifestazioni...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=239"
-  },
-  {
-   "id": "bando-240",
-   "pubblicato": "2026-02-26",
-   "scadenza": "2026-03-15",
-   "titolo": "Leroy Merlin: \"Bricolage del Cuore\"",
-   "sommario": "Migliorare la casa significa migliorare la vita.Per questo motivo, siamo orgogliosi di annunciare l'apertura della Call 2026 per il \"Bricolage del...",
-   "url": "https://www.csvastialessandria.it/bandi/articolo.asp?id=240"
-  }
- ]
+ "bandi": []
 }
