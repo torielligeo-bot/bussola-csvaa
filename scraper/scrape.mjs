@@ -67,12 +67,22 @@ function mesiDaLeggere(anno, mese) {
   return out;
 }
 
+class SitoNonRaggiungibile extends Error {}
+
 async function leggiSito() {
   const { anno, mese } = adessoRoma();
   const giorni = [];
+  let mesiLetti = 0;
   for (const [m, a] of mesiDaLeggere(anno, mese)) {
-    giorni.push(...giorniConEventi(await scarica(`/index.asp?control=OK&mese=${m}&anno=${a}`)));
+    // un mese che non risponde non deve fermare tutto: si salta e si riprova al giro dopo
+    try {
+      giorni.push(...giorniConEventi(await scarica(`/index.asp?control=OK&mese=${m}&anno=${a}`)));
+      mesiLetti++;
+    } catch (e) {
+      console.warn('Calendario non letto', `${m}/${a}`, e.message);
+    }
   }
+  if (!mesiLetti) throw new SitoNonRaggiungibile('nessuna pagina del calendario ha risposto');
   const eventi = [];
   for (const g of [...new Set(giorni)]) {
     const [a, m, d] = g.split('-').map(Number);
@@ -247,7 +257,17 @@ async function main() {
   let stato = {};
   try { stato = JSON.parse(await fs.readFile(FILE_STATO, 'utf8')); } catch { /* primo avvio */ }
 
-  const dati = await leggiSito();
+  let dati;
+  try {
+    dati = await leggiSito();
+  } catch (e) {
+    if (e instanceof SitoNonRaggiungibile) {
+      // Il sito del CSVAA è fermo o in errore: si tengono i dati dell'ultimo giro e si riprova tra un'ora
+      console.log(`::warning::Sito del CSVAA non raggiungibile (${e.message}). Dati precedenti mantenuti.`);
+      return;
+    }
+    throw e;
+  }
   if (!dati.eventi.length && !dati.notizie.length) throw new Error('Nessun dato letto: il sito potrebbe aver cambiato struttura');
 
   const uscita = { aggiornato: new Date().toISOString(), fonte: BASE, ...dati };
